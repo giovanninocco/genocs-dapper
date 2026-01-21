@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<PackageId>Genocs.DapperDemo.Domain</PackageId>
+		<RootNamespace>Genocs.DapperDemo.Domain</RootNamespace>
+		<AssemblyName>Genocs.DapperDemo.Domain</AssemblyName>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Dapper" Version="2.1.66" />
+		<PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.4" />
+		<PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.2" />
+	</ItemGroup>	
+	
+</Project>

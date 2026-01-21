@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="src/Genocs.Dapper.Demo.IntegrationTests/Genocs.Dapper.Demo.IntegrationTests.csproj" Id="db79d418-c976-4e3b-bbf0-73cbf3fa578a" />
+    <Project Path="src/Genocs.Dapper.Demo.UnitTests/Genocs.Dapper.Demo.UnitTests.csproj" />
+  </Folder>
+  <Project Path="src/Domain/Domain.csproj" Id="8f21fcf3-e1a3-4734-93d0-96e591698c7b" />
+  <Project Path="src/Host/Host.csproj" />
+</Solution>
